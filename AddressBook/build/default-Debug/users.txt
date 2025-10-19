@@ -1,0 +1,5 @@
+AAJohn Smith | New York, 123 Main Street | +1-555-1234
+David Wilson | Phoenix, 654 Maple Drive | +1-555-5678
+Emily Davis | Houston, 321 Pine Lane | +1-555-4567
+Michael Brown | Chicago, 789 Elm Road | +1-555-3456
+Sarah Johnson | Los Angeles, 456 Oak Avenue | +1-555-2345
